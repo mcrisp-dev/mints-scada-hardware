@@ -501,7 +501,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:D_Schottky_Dual_Series_ACK"
+		(symbol "Device:D_Schottky_Dual_Series_AKC"
 			(pin_names
 				(offset 0.762)
 				(hide yes)
@@ -517,7 +517,7 @@
 					)
 				)
 			)
-			(property "Value" "D_Schottky_Dual_Series_ACK"
+			(property "Value" "D_Schottky_Dual_Series_AKC"
 				(at 0 2.54 0)
 				(effects
 					(font
@@ -543,7 +543,7 @@
 					(hide yes)
 				)
 			)
-			(property "Description" "Dual Schottky diode, anode/center/cathode"
+			(property "Description" "Dual Schottky diode, anode/cathode/center"
 				(at 0 0 0)
 				(effects
 					(font
@@ -561,13 +561,25 @@
 					(hide yes)
 				)
 			)
-			(symbol "D_Schottky_Dual_Series_ACK_0_1"
+			(symbol "D_Schottky_Dual_Series_AKC_0_1"
 				(polyline
 					(pts
 						(xy -3.81 1.27) (xy -1.27 0) (xy -3.81 -1.27) (xy -3.81 1.27) (xy -3.81 1.27) (xy -3.81 1.27)
 					)
 					(stroke
 						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.81 0) (xy 3.81 0)
+					)
+					(stroke
+						(width 0)
 						(type default)
 					)
 					(fill
@@ -671,18 +683,6 @@
 				)
 				(polyline
 					(pts
-						(xy 3.81 0) (xy -3.81 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
 						(xy 3.81 -1.27) (xy 4.318 -1.27) (xy 4.318 -1.016) (xy 4.318 -1.016)
 					)
 					(stroke
@@ -733,7 +733,7 @@
 							)
 						)
 					)
-					(number "2"
+					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -751,7 +751,7 @@
 							)
 						)
 					)
-					(number "3"
+					(number "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4324,7 +4324,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:D_Schottky_Dual_Series_ACK")
+		(lib_id "Device:D_Schottky_Dual_Series_AKC")
 		(at 184.15 171.45 270)
 		(mirror x)
 		(unit 1)
@@ -4361,7 +4361,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://toshiba.semicon-storage.com/info/1SS396_datasheet_en_20230615.pdf?did=3384&prodName=1SS396"
+		(property "Datasheet" "~"
 			(at 184.15 171.45 0)
 			(effects
 				(font
@@ -4370,7 +4370,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Diode Array 1 Pair Series Connection 40 V 70mA Surface Mount TO-236-3, SC-59, SOT-23-3"
+		(property "Description" "Dual Schottky diode, anode/cathode/center"
 			(at 184.15 171.45 0)
 			(effects
 				(font
@@ -4639,7 +4639,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:D_Schottky_Dual_Series_ACK")
+		(lib_id "Device:D_Schottky_Dual_Series_AKC")
 		(at 184.15 132.08 270)
 		(mirror x)
 		(unit 1)
@@ -4676,7 +4676,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://toshiba.semicon-storage.com/info/1SS396_datasheet_en_20230615.pdf?did=3384&prodName=1SS396"
+		(property "Datasheet" "~"
 			(at 184.15 132.08 0)
 			(effects
 				(font
@@ -4685,7 +4685,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Diode Array 1 Pair Series Connection 40 V 70mA Surface Mount TO-236-3, SC-59, SOT-23-3"
+		(property "Description" "Dual Schottky diode, anode/cathode/center"
 			(at 184.15 132.08 0)
 			(effects
 				(font
@@ -5281,7 +5281,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:D_Schottky_Dual_Series_ACK")
+		(lib_id "Device:D_Schottky_Dual_Series_AKC")
 		(at 198.12 158.75 270)
 		(mirror x)
 		(unit 1)
@@ -5318,7 +5318,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://toshiba.semicon-storage.com/info/1SS396_datasheet_en_20230615.pdf?did=3384&prodName=1SS396"
+		(property "Datasheet" "~"
 			(at 198.12 158.75 0)
 			(effects
 				(font
@@ -5327,7 +5327,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Diode Array 1 Pair Series Connection 40 V 70mA Surface Mount TO-236-3, SC-59, SOT-23-3"
+		(property "Description" "Dual Schottky diode, anode/cathode/center"
 			(at 198.12 158.75 0)
 			(effects
 				(font
@@ -7042,7 +7042,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:D_Schottky_Dual_Series_ACK")
+		(lib_id "Device:D_Schottky_Dual_Series_AKC")
 		(at 196.85 198.12 270)
 		(mirror x)
 		(unit 1)
@@ -7079,7 +7079,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://toshiba.semicon-storage.com/info/1SS396_datasheet_en_20230615.pdf?did=3384&prodName=1SS396"
+		(property "Datasheet" "~"
 			(at 196.85 198.12 0)
 			(effects
 				(font
@@ -7088,7 +7088,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Diode Array 1 Pair Series Connection 40 V 70mA Surface Mount TO-236-3, SC-59, SOT-23-3"
+		(property "Description" "Dual Schottky diode, anode/cathode/center"
 			(at 196.85 198.12 0)
 			(effects
 				(font
@@ -7134,7 +7134,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:D_Schottky_Dual_Series_ACK")
+		(lib_id "Device:D_Schottky_Dual_Series_AKC")
 		(at 198.12 119.38 270)
 		(mirror x)
 		(unit 1)
@@ -7171,7 +7171,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://toshiba.semicon-storage.com/info/1SS396_datasheet_en_20230615.pdf?did=3384&prodName=1SS396"
+		(property "Datasheet" "~"
 			(at 198.12 119.38 0)
 			(effects
 				(font
@@ -7180,7 +7180,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Diode Array 1 Pair Series Connection 40 V 70mA Surface Mount TO-236-3, SC-59, SOT-23-3"
+		(property "Description" "Dual Schottky diode, anode/cathode/center"
 			(at 198.12 119.38 0)
 			(effects
 				(font
@@ -7380,7 +7380,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:D_Schottky_Dual_Series_ACK")
+		(lib_id "Device:D_Schottky_Dual_Series_AKC")
 		(at 184.15 92.71 270)
 		(mirror x)
 		(unit 1)
@@ -7417,7 +7417,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://toshiba.semicon-storage.com/info/1SS396_datasheet_en_20230615.pdf?did=3384&prodName=1SS396"
+		(property "Datasheet" "~"
 			(at 184.15 92.71 0)
 			(effects
 				(font
@@ -7426,7 +7426,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Diode Array 1 Pair Series Connection 40 V 70mA Surface Mount TO-236-3, SC-59, SOT-23-3"
+		(property "Description" "Dual Schottky diode, anode/cathode/center"
 			(at 184.15 92.71 0)
 			(effects
 				(font
@@ -8803,7 +8803,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:D_Schottky_Dual_Series_ACK")
+		(lib_id "Device:D_Schottky_Dual_Series_AKC")
 		(at 184.15 210.82 270)
 		(mirror x)
 		(unit 1)
@@ -8840,7 +8840,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://toshiba.semicon-storage.com/info/1SS396_datasheet_en_20230615.pdf?did=3384&prodName=1SS396"
+		(property "Datasheet" "~"
 			(at 184.15 210.82 0)
 			(effects
 				(font
@@ -8849,7 +8849,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Diode Array 1 Pair Series Connection 40 V 70mA Surface Mount TO-236-3, SC-59, SOT-23-3"
+		(property "Description" "Dual Schottky diode, anode/cathode/center"
 			(at 184.15 210.82 0)
 			(effects
 				(font
@@ -8895,7 +8895,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:D_Schottky_Dual_Series_ACK")
+		(lib_id "Device:D_Schottky_Dual_Series_AKC")
 		(at 198.12 80.01 270)
 		(mirror x)
 		(unit 1)
@@ -8932,7 +8932,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://toshiba.semicon-storage.com/info/1SS396_datasheet_en_20230615.pdf?did=3384&prodName=1SS396"
+		(property "Datasheet" "~"
 			(at 198.12 80.01 0)
 			(effects
 				(font
@@ -8941,7 +8941,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Diode Array 1 Pair Series Connection 40 V 70mA Surface Mount TO-236-3, SC-59, SOT-23-3"
+		(property "Description" "Dual Schottky diode, anode/cathode/center"
 			(at 198.12 80.01 0)
 			(effects
 				(font
