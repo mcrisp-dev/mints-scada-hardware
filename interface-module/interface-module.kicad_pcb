@@ -16003,7 +16003,6 @@
 		)
 	)
 	(footprint "Package_TO_SOT_SMD:SOT-23"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "92eff65d-cca5-4ee1-98c1-b1bd26600270")
 		(at 128.6 98.6 180)
